@@ -7,11 +7,11 @@ Welcome to the MyReads wiki!
 
 ![main page](https://github.com/brunabarbosa/MyReads/blob/master/demo/mainPage.png)
 
-## Books can be moved between shelves
+## Books can be moved between shelves:
 
 ![change shelf](https://github.com/brunabarbosa/MyReads/blob/master/demo/changeShelf.png)
 
-We can mark books we are currently reading as read very easily:
+## We can mark books we are currently reading as read very easily:
 
 ![shelf changed](https://github.com/brunabarbosa/MyReads/blob/master/demo/shelfChanged.png)
 
